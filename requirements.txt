@@ -1,0 +1,7 @@
+# Screenshot Backup Tool Requirements
+# Standard library modules only - no additional installations needed
+
+# Optional enhancements (uncomment if needed):
+# pillow>=9.0.0        # For image processing
+# watchdog>=2.1.0      # For real-time monitoring  
+# schedule>=1.1.0      # For advanced scheduling

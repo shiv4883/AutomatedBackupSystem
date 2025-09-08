@@ -1,0 +1,15 @@
+{
+  "source_folder": "/Users/arcane/Desktop",
+  "backup_folder": "/Users/arcane/Documents/screenshots",
+  "organize_by_date": true,
+  "delete_after_backup": false,
+  "auto_backup_interval": 300,
+  "max_consecutive_failures": 3,
+  "log_level": "INFO",
+  "screenshot_patterns": [
+    "Screenshot.*\.png$",
+    "Screen Shot.*\.png$", 
+    "CleanShot.*\.png$",
+    ".*screenshot.*\.png$"
+  ]
+}
